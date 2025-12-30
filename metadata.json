@@ -1,0 +1,7 @@
+{
+  "name": "Gestão de inspeções - GSV",
+  "description": "Sistema completo para controle de produção de peças agrícolas, incluindo gestão de OPs, inspeções de qualidade, cronometragem de etapas e análise de produtividade com IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
